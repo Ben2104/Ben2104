@@ -119,8 +119,8 @@
       <text x="957" y="55" text-anchor="end">DIVE DEPTH</text>
       <path d="M942 85V325M929 85H942M936 125H942M936 165H942M929 205H942M936 245H942M936 285H942M929 325H942" stroke="#91cad1" opacity=".68"/>
       <text x="919" y="89" text-anchor="end">0 m</text>
-      <text x="919" y="209" id="depth" text-anchor="end">2,696 m</text>
-      <text x="919" y="329" id="scale" text-anchor="end">5,392 m</text>
+      <text x="919" y="209" id="depth" text-anchor="end">2,697 m</text>
+      <text x="919" y="329" id="scale" text-anchor="end">5,394 m</text>
       <g id="depth-pointer" transform="translate(0 0)"><g class="needle" fill="#ffd19e">
         <path d="M951 197l-9 8 9 8Z"/>
         <circle cx="942" cy="205" r="2.2"/>
