@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500">
+  <title>Khoi Hoang Do — below the surface</title>
+  <style>
+    .current { animation: current 12s ease-in-out infinite; }
+    .swim { animation: swim 9s ease-in-out infinite; }
+    .return { animation-delay: -4s; }
+    .bubbles { animation: rise 6s linear infinite; }
+    .descent { animation: descend 2.8s cubic-bezier(.25,.65,.28,1) both; }
+    .needle { animation: settle 2.8s cubic-bezier(.25,.65,.28,1) both; }
+    @keyframes current { 50% { transform: translateX(52px); opacity: .45; } }
+    @keyframes swim { 50% { transform: translate(57px,-19px); } }
+    @keyframes rise { 0% { opacity: 0; } 18% { opacity: .8; } 85% { opacity: .2; } 100% { transform: translate(20px,-95px); opacity: 0; } }
+    @keyframes descend { from { transform: translateY(72px); } }
+    @keyframes settle { from { transform: translateY(-119px); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <linearGradient id="water" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#12556b"/>
+      <stop offset=".41" stop-color="#0a2c45"/>
+      <stop offset="1" stop-color="#06101e"/>
+    </linearGradient>
+    <radialGradient id="surface" cx=".51" cy="0" r=".75" gradientTransform="scale(1 .63)">
+      <stop stop-color="#78e7df" stop-opacity=".48"/>
+      <stop offset="1" stop-color="#78e7df" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="light" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#c3ffff" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#a6ffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sand" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#143243"/>
+      <stop offset="1" stop-color="#080f1c"/>
+    </linearGradient>
+    <pattern id="plankton" width="113" height="97" patternUnits="userSpaceOnUse">
+      <circle cx="14" cy="18" r="1" fill="#9ceadd" opacity=".33"/>
+      <circle cx="53" cy="62" r="1.3" fill="#92dffe" opacity=".27"/>
+      <circle cx="95" cy="41" r=".7" fill="#cffcf5" opacity=".49"/>
+      <circle cx="28" cy="82" r=".8" fill="#cffcf5" opacity=".33"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1000" height="500" rx="20"/></clipPath>
+    <g id="fish">
+      <path d="M0 0Q17-20 42-4L56-14 53 0 56 14 42 5Q17 20 0 0Z" fill="currentColor"/>
+      <path d="M7 1Q23 10 41 3M24-9Q30-3 25 5" fill="none" stroke="#d0fff5" opacity=".38"/>
+      <circle cx="11" cy="-2" r="1.9" fill="#061a2d"/>
+    </g>
+    <g id="coral" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
+      <path d="M0 0Q-9-24-4-56M-5-29Q-26-35-32-54M-17-37Q-19-51-15-64M-3-47Q8-56 6-71M-2-16Q24-25 26-50M19-32Q13-41 17-54M24-40Q35-43 40-55M-6-14Q-35-20-41-34"/>
+      <g fill="#c8fff0" stroke="none"><circle cx="-4" cy="-56" r="2.6"/><circle cx="-32" cy="-54" r="2.3"/><circle cx="-15" cy="-64" r="2.2"/><circle cx="6" cy="-71" r="2.7"/><circle cx="26" cy="-50" r="2.2"/><circle cx="17" cy="-54" r="2.5"/><circle cx="40" cy="-55" r="2.2"/><circle cx="-41" cy="-34" r="2.5"/></g>
+    </g>
+    <g id="kelp" fill="currentColor">
+      <path d="M0 0C-4-31 24-48 12-94 39-61 11-36 4 0Z M-1 0C-18-16-32-37-21-70-18-39 1-25 3 0Z M4 0C13-28 32-31 36-56 47-33 18-21 7 0Z"/>
+    </g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="500" fill="url(#water)"/>
+    <rect width="1000" height="500" fill="url(#surface)"/>
+    <path d="M0 21Q171 39 333 16T645 17T1000 14M0 34Q163 44 307 24T605 26T1000 21" fill="none" stroke="#b2f7ed" opacity=".22"/>
+    <path class="current" d="M302 0H335L172 390H65ZM428 0H489L462 412H292ZM553 0H599L764 436H578ZM665 0H683L981 361H886Z" fill="url(#light)" opacity=".7"/>
+    <rect width="1000" height="500" fill="url(#plankton)"/>
+    <g class="descent">
+      <path d="M0 456Q85 390 172 413T363 435Q460 393 529 415T714 443Q862 384 1000 439V500H0Z" fill="#112f45"/>
+      <g opacity=".55">
+        <use href="#kelp" transform="translate(92 454) scale(1.3)" color="#287075"/>
+        <use href="#coral" transform="translate(193 444) scale(.82)" color="#7297b4"/>
+        <use href="#coral" transform="translate(492 452) scale(1.23)" color="#438a96"/>
+        <use href="#kelp" transform="translate(795 450) scale(.96)" color="#257983"/>
+        <use href="#kelp" transform="translate(944 465) scale(1.4)" color="#285977"/>
+      </g>
+      <path d="M0 460Q81 438 159 453T333 459T516 451T707 456T874 465T1000 445V500H0Z" fill="url(#sand)"/>
+      <g>
+        <use href="#coral" transform="translate(42 474) scale(1.13)" color="#559ba1"/>
+        <use href="#coral" transform="translate(148 472) scale(.81)" color="#d197a6"/>
+        <use href="#kelp" transform="translate(251 490) scale(.83)" color="#24656c"/>
+        <use href="#coral" transform="translate(338 490) scale(1.21)" color="#7cb9bb"/>
+        <use href="#coral" transform="translate(416 480) scale(.68)" color="#d8ac79"/>
+        <use href="#coral" transform="translate(583 481) scale(1.04)" color="#9b92c7"/>
+        <use href="#kelp" transform="translate(666 497) scale(1.1)" color="#327978"/>
+        <use href="#coral" transform="translate(746 487) scale(.88)" color="#dc9a9e"/>
+        <use href="#coral" transform="translate(877 478) scale(1.07)" color="#6fb9b5"/>
+        <use href="#coral" transform="translate(957 485) scale(.7)" color="#d2ac78"/>
+      </g>
+      <path d="M0 484Q100 467 229 488T477 490T708 486T1000 483V500H0Z" fill="#08111e" opacity=".8"/>
+    </g>
+    <g class="swim">
+      <use href="#fish" transform="translate(136 126) scale(1.31)" color="#e7ba86"/>
+      <use href="#fish" transform="translate(193 149) scale(.58)" color="#9fc8b9"/>
+      <use href="#fish" transform="translate(119 156) scale(.42)" color="#70a9a7"/>
+    </g>
+    <g class="swim return">
+      <use href="#fish" transform="translate(742 116) scale(-1.08 1.08)" color="#83daca"/>
+      <use href="#fish" transform="translate(774 135) scale(-.55 .55)" color="#77b8c5"/>
+      <use href="#fish" transform="translate(720 143) scale(-.43 .43)" color="#81adae"/>
+    </g>
+    <g transform="translate(183 346) rotate(-12)">
+      <path d="M29-4 139-23 139 35 29 7Z" fill="#a7faed" opacity=".10"/>
+      <path d="M-11 1-30 7-48-2M-12 6-31 18-47 15" fill="none" stroke="#82b5bc" stroke-width="5" stroke-linecap="round"/>
+      <path d="m-44-4-13-7-3 6 12 8m4 11-14-2-2 6 15 2" fill="#69aeac"/>
+      <path d="M-15-5Q-3-12 9-6L15 2 4 10-16 8Z" fill="#15364c" stroke="#83bdc3"/>
+      <rect x="-12" y="-12" width="19" height="6" rx="3" fill="#dfa873"/>
+      <circle cx="15" cy="-5" r="7" fill="#9dded8"/>
+      <path d="M15-9h6l2 6-6 2Z" fill="#194052"/>
+      <path d="m6 5 11 7 12-7" fill="none" stroke="#82b5bc" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="29" cy="4" r="2" fill="#cffcf0"/>
+    </g>
+    <g class="bubbles" fill="none" stroke="#aaf2e9" opacity=".48">
+      <circle cx="206" cy="323" r="3.4"/><circle cx="213" cy="311" r="2.2"/><circle cx="204" cy="297" r="4.5"/>
+    </g>
+    <g text-anchor="middle">
+      <!-- Customize the name and caption here. Keep the title and README alt text in sync. -->
+      <text x="500" y="168" fill="#a3e4dc" font-family="monospace" font-size="15" letter-spacing="5">LONG BEACH, CA</text>
+      <text x="500" y="246" fill="#e8fff9" font-family="Georgia, serif" font-size="79" letter-spacing="-2">Khoi Hoang Do</text>
+      <path d="M371 272H467M533 272H629" stroke="#7dc9c3" opacity=".54"/>
+      <path d="m500 267 5 5-5 5-5-5Z" fill="#f4c291"/>
+      <text x="500" y="312" fill="#bce2e4" font-family="Georgia, serif" font-size="26" font-style="italic">Below the surface</text>
+    </g>
+    <g fill="#9dd6d7" font-family="monospace" font-size="13" letter-spacing="1">
+      <text x="39" y="55">PACIFIC REEF</text>
+      <text x="957" y="55" text-anchor="end">DIVE DEPTH</text>
+      <path d="M942 85V325M929 85H942M936 125H942M936 165H942M929 205H942M936 245H942M936 285H942M929 325H942" stroke="#91cad1" opacity=".68"/>
+      <text x="919" y="89" text-anchor="end">0 m</text>
+      <text x="919" y="209" text-anchor="end">15 m</text>
+      <text x="919" y="329" text-anchor="end">30 m</text>
+      <g class="needle" fill="#ffd19e">
+        <path d="M951 197l-9 8 9 8Z"/>
+        <circle cx="942" cy="205" r="2.2"/>
+      </g>
+    </g>
+    <rect x=".5" y=".5" width="999" height="499" rx="19.5" fill="none" stroke="#8bd9d2" stroke-opacity=".28"/>
+  </g>
+</svg>

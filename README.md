@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-wave.png">
-  <img src="./assets/profile-wave.gif" alt="KHOI DO beside a star sweeping across a luminous wave">
-</picture>
+![Khoi Hoang Do in a Pacific reef, with schools of fish, a diver, and light filtering down to coral.](./assets/profile-reef.svg)
 
 # Hi, I’m Khoi Hoang Do.
 
