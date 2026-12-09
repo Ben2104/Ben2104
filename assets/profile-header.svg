@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="148" viewBox="0 0 880 148">
+  <defs>
+    <linearGradient id="field" x2="0.95" y2="1">
+      <stop stop-color="#101114"/>
+      <stop offset="1" stop-color="#201916"/>
+    </linearGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.8" fill="#f7ece3" opacity=".18"/>
+    </pattern>
+    <clipPath id="card">
+      <rect width="880" height="148" rx="14"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <path fill="url(#field)" d="M0 0h880v148H0z"/>
+    <path fill="url(#grid)" d="M0 0h880v148H0z"/>
+    <g fill="none" stroke="#e8d7ca" stroke-opacity=".24">
+      <ellipse cx="614" cy="74" rx="238" ry="48" transform="rotate(-10 614 74)"/>
+      <ellipse cx="614" cy="74" rx="238" ry="48" transform="rotate(10 614 74)"/>
+      <path d="M366 74h487" stroke-dasharray="3 7" stroke-opacity=".3"/>
+    </g>
+    <g fill="#151417" stroke="#e8d7ca">
+      <circle cx="460" cy="65" r="3.5"/>
+      <circle cx="576" cy="29" r="3.5"/>
+      <circle cx="729" cy="45" r="3.5"/>
+    </g>
+    <path d="M376 74h47l37-9 71 39 93-30 105-29 71 41h80" fill="none" stroke="#ff9451" stroke-width="1.75"/>
+    <g fill="#ff9451">
+      <circle cx="460" cy="65" r="3.5"/>
+      <circle cx="531" cy="104" r="3.5"/>
+      <circle cx="624" cy="74" r="4.5"/>
+      <circle cx="729" cy="45" r="3.5"/>
+      <circle cx="800" cy="86" r="3.5"/>
+    </g>
+    <circle cx="624" cy="74" r="9" fill="none" stroke="#ff9451" stroke-opacity=".6"/>
+    <path d="M52 110h37" stroke="#ff9451" stroke-width="3"/>
+    <text x="50" y="87" fill="#f6f2ee" font-family="system-ui, sans-serif" font-weight="800" font-size="44" letter-spacing="-1.8">KHOI DO</text>
+  </g>
+</svg>
