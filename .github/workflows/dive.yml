@@ -1,4 +1,4 @@
-name: Refresh dive log
+name: Refresh contribution skyline
 on:
   schedule:
     - cron: '37 12 * * *'
@@ -13,13 +13,18 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install renderer
+        run: python -m pip install Pillow==11.3.0
       - name: Read public calendar
-        run: python3 scripts/refresh.py "$GITHUB_REPOSITORY_OWNER"
+        run: python scripts/refresh.py "$GITHUB_REPOSITORY_OWNER"
       - name: Publish changed snapshot
         run: |
-          git add -- README.md assets/profile-reef.svg assets/dive-log.svg
+          git add -- README.md assets/night-skyline.gif assets/night-skyline.png
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Refresh public dive log'
+          git commit -m 'Refresh public contribution skyline'
           git push
