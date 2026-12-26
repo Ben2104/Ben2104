@@ -18,12 +18,12 @@ Emerging software engineer. Building interactive tools and learning by shipping.
 <!-- skyline:start -->
 **2,722 contributions · 187 active days**
 
-Jan 1–Dec 24, 2026 · Taller blocks mark busier days
+Jan 1–Dec 25, 2026 · Taller blocks mark busier days
 
 <picture>
   <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/night-skyline.gif">
-  <img src="./assets/night-skyline.png" alt="Isometric GitHub contribution calendar. Taller columns mark busier days. Best day: October 24, with 175 contributions. Longest streak: 37 days. Streak ending December 24: 0 days." width="100%">
+  <img src="./assets/night-skyline.png" alt="Isometric GitHub contribution calendar. Taller columns mark busier days. Best day: October 24, with 175 contributions. Longest streak: 37 days. Streak ending December 25: 0 days." width="100%">
 </picture>
 
-[Public GitHub activity](https://github.com/users/Ben2104/contributions?from=2026-01-01&to=2026-12-24)
+[Public GitHub activity](https://github.com/users/Ben2104/contributions?from=2026-01-01&to=2026-12-25)
 <!-- skyline:end -->
